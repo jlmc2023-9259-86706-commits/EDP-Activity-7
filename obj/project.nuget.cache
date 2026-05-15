@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ENguuRBoNFg=",
+  "dgSpecHash": "laYIG1xepO0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\LloydCuario\\OneDrive\\Documents\\3rd year 2nd Sem\\Event Driven\\PropertyApp\\PropertyApp.csproj",
+  "projectFilePath": "C:\\Users\\LloydCuario\\OneDrive\\Documents\\3rd year 2nd Sem\\Event Driven\\EDP-Activity-7\\PropertyApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\LloydCuario\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
     "C:\\Users\\LloydCuario\\.nuget\\packages\\closedxml\\0.105.0\\closedxml.0.105.0.nupkg.sha512",
